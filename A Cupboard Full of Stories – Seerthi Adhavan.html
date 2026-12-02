@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>A Cupboard Full of Stories – Seerthi Adhavan</title>
+<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@400;600&family=Fraunces:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+<style>
+:root{--paper:#e9dcc0;--paper2:#f4ead3;--ink:#3b2a1d;--wood1:#7a4a26;--wood2:#4f2d15;--wood3:#a06a3c;--brass:#c9a24b;--red:#9c3b2e;--sage:#7d8a62;--bg:#c8ad84;--parchment:#efe1c4;--sheet:#efe3c6;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--paper:#d9c9a6;--paper2:#e6d8b8;--bg:#422d1c;--sheet:#3a2a1b;--ink:#3b2a1d}}
+:root[data-theme="dark"]{--paper:#d9c9a6;--paper2:#e6d8b8;--bg:#422d1c;--sheet:#3a2a1b;--ink:#3b2a1d}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;background-color:var(--bg);color:var(--ink);font-family:'Fraunces',Georgia,serif;overflow-x:hidden;position:relative;
+background-image:
+  radial-gradient(ellipse at 50% 45%,rgba(255,244,216,.38) 0%,rgba(120,80,40,.18) 65%,rgba(55,32,14,.42) 100%),
+  url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='420' height='420' viewBox='0 0 420 420'%3E%3Cfilter id='g'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.8' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0.42 0 0 0 0 0.28 0 0 0 0 0.14 0 0 0 0.08 0'/%3E%3C/filter%3E%3Crect width='420' height='420' filter='url(%23g)'/%3E%3Cg fill='none' stroke='%234b3019' stroke-opacity='0.18' stroke-linecap='round'%3E%3Cpath d='M18 38c14-12 24 8 34-4s20 10 34-3 18 8 32-2 22 6 38-3' stroke-width='1.3'/%3E%3Cpath d='M26 72c18-10 22 9 38-4 14-11 20 8 36-3s24 9 42-2 22 6 34-1' stroke-width='1.2'/%3E%3Cpath d='M210 48c16-12 24 10 38-4s18 9 34-2 20 8 36-3 22 7 36-2' stroke-width='1.2'/%3E%3Cpath d='M190 92c12-10 22 7 34-3s22 8 38-4 20 10 36-1' stroke-width='1.1'/%3E%3Cpath d='M30 220c15-11 26 9 40-3s18 8 34-2 24 9 40-3' stroke-width='1.1'/%3E%3Cpath d='M235 260c16-9 22 8 38-3s22 8 36-3 18 8 34-2' stroke-width='1.1'/%3E%3Cpath d='M22 365c16-11 24 9 40-3s20 8 38-4 20 9 36-2 20 7 34-1' stroke-width='1.3'/%3E%3Cpath d='M220 390c14-10 24 8 38-3s20 8 34-2 22 8 38-3' stroke-width='1.2'/%3E%3Ccircle cx='355' cy='140' r='26' stroke-dasharray='4 3' stroke-width='1'/%3E%3Ccircle cx='355' cy='140' r='19' stroke-width='0.9'/%3E%3Cpath d='M332 140h46M336 134h38M336 146h38' stroke-width='0.8'/%3E%3Ccircle cx='66' cy='310' r='24' stroke-dasharray='3 3' stroke-width='1'/%3E%3Ccircle cx='66' cy='310' r='17' stroke-width='0.8'/%3E%3C/g%3E%3C/svg%3E"),
+  repeating-linear-gradient(0deg,rgba(85,54,24,.035) 0 1px,transparent 1px 28px);
+background-size:cover,420px 420px,auto}
+.hand{font-family:'Caveat','Bradley Hand',cursive}
+
+/* Scrapbook Stage & Layered Collage */
+.scrapbook-stage{position:relative;z-index:2;min-height:100vh;display:flex;align-items:center;justify-content:center;padding:clamp(18px,3.5vw,42px) clamp(10px,3vw,28px) clamp(28px,4vw,54px)}
+.scrapbook-wrap{position:relative;width:min(920px,96vw)}
+.scrapbook-paper{position:relative;padding:clamp(28px,4.5vw,48px) clamp(18px,5vw,56px) clamp(38px,5vw,60px)}
+.scrapbook-sheet-bg{position:absolute;inset:0;z-index:1;pointer-events:none;filter:drop-shadow(0 18px 34px rgba(36,20,8,.38));
+border:22px solid transparent;
+border-image-source:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='90' height='90' viewBox='0 0 90 90'%3E%3Cpath d='M15 11 Q22.5 2 30 11 Q37.5 2 45 11 Q52.5 2 60 11 Q67.5 2 75 11 Q85 5 79 15 Q88 22.5 79 30 Q88 37.5 79 45 Q88 52.5 79 60 Q88 67.5 79 75 Q85 85 75 79 Q67.5 88 60 79 Q52.5 88 45 79 Q37.5 88 30 79 Q22.5 88 15 79 Q5 85 11 75 Q2 67.5 11 60 Q2 52.5 11 45 Q2 37.5 11 30 Q2 22.5 11 15 Q5 5 15 11 Z' fill='%23efe1c4' stroke='%23d7c097' stroke-width='0.9'/%3E%3C/svg%3E");
+border-image-slice:30 fill;border-image-repeat:round}
+.paper-distress{position:absolute;inset:2px;pointer-events:none;z-index:1;border-radius:4px;
+background-image:
+  radial-gradient(ellipse 38% 28% at 14% 22%,rgba(176,136,84,.22),transparent 70%),
+  radial-gradient(ellipse 32% 24% at 86% 18%,rgba(168,125,74,.19),transparent 70%),
+  radial-gradient(ellipse 42% 30% at 78% 82%,rgba(176,136,84,.24),transparent 72%),
+  radial-gradient(ellipse 35% 26% at 18% 76%,rgba(162,120,72,.21),transparent 70%),
+  radial-gradient(circle at 50% 50%,rgba(255,248,232,.35),rgba(195,158,108,.12) 85%),
+  url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220' viewBox='0 0 220 220'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.65' numOctaves='4' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0.52 0 0 0 0 0.36 0 0 0 0 0.18 0 0 0 0.11 0'/%3E%3C/filter%3E%3Crect width='220' height='220' filter='url(%23n)'/%3E%3C/svg%3E")}
+
+/* Tucked scraps behind the parchment sheet */
+.collage-bg{position:absolute;inset:0;pointer-events:none;z-index:0}
+.scrap-card{position:absolute;box-shadow:0 6px 14px rgba(32,18,7,.28);border-radius:2px}
+.scrap-ledger{top:4%;left:-18px;width:clamp(110px,18vw,175px);height:clamp(130px,22vw,210px);background:#e3d0ae;transform:rotate(-8deg);border:1px solid rgba(110,75,40,.22);
+background-image:linear-gradient(90deg,transparent 24px,rgba(156,59,46,.22) 24px,rgba(156,59,46,.22) 25px,transparent 25px),repeating-linear-gradient(0deg,transparent 0 15px,rgba(90,65,40,.14) 15px 16px)}
+.scrap-stamp-sheet{top:10%;right:-16px;width:clamp(95px,15vw,150px);height:clamp(120px,19vw,185px);background:#d8c19d;transform:rotate(7deg);border:1px dashed rgba(90,55,28,.3);
+background-image:radial-gradient(circle at 60% 40%,rgba(156,59,46,.16),transparent 60%),repeating-linear-gradient(45deg,rgba(125,138,98,.08) 0 8px,transparent 8px 16px)}
+.scrap-gingham{bottom:10%;left:-14px;width:clamp(90px,14vw,145px);height:clamp(110px,18vw,175px);background:#e7d9bf;transform:rotate(6deg);
+background-image:linear-gradient(90deg,rgba(156,59,46,.13) 50%,transparent 50%),linear-gradient(rgba(156,59,46,.13) 50%,transparent 50%);background-size:16px 16px}
+.scrap-postcard{bottom:6%;right:-16px;width:clamp(115px,18vw,180px);height:clamp(90px,14vw,140px);background:#e9dac0;transform:rotate(-6deg);border:1px solid rgba(100,68,35,.22);
+background-image:repeating-linear-gradient(-45deg,rgba(156,59,46,.25) 0 6px,#e9dac0 6px 12px,rgba(95,134,163,.25) 12px 18px,#e9dac0 18px 24px);background-size:100% 8px;background-repeat:no-repeat;background-position:top}
+
+/* Decorative scrapbook props on the parchment */
+.prop{position:absolute;pointer-events:none;z-index:2}
+.prop-clip{top:8px;left:clamp(22px,4vw,42px);width:clamp(46px,7vw,68px);transform:rotate(-14deg);filter:drop-shadow(2px 4px 3px rgba(35,20,8,.28));z-index:4}
+.prop-note{top:clamp(26px,3.2vw,38px);left:clamp(28px,4.4vw,50px);width:clamp(68px,11vw,105px);height:clamp(54px,9vw,80px);background:#f7edd6;transform:rotate(-7deg);box-shadow:0 3px 8px rgba(45,28,12,.22);border:1px solid rgba(120,85,45,.18);
+background-image:repeating-linear-gradient(transparent 0 13px,rgba(120,90,50,.18) 13px 14px);z-index:2}
+.prop-rose{top:clamp(-4px,1vw,12px);right:clamp(8px,2.8vw,28px);width:clamp(95px,15vw,152px);filter:drop-shadow(3px 6px 6px rgba(40,22,10,.32));z-index:4}
+.prop-book{bottom:clamp(-6px,1vw,10px);left:clamp(6px,2.6vw,28px);width:clamp(110px,18vw,190px);transform:rotate(-5deg);filter:drop-shadow(4px 7px 8px rgba(35,18,6,.36));z-index:4}
+.prop-seal-cluster{bottom:clamp(14px,2.6vw,30px);right:clamp(16px,3vw,36px);width:clamp(105px,17vw,176px);filter:drop-shadow(2px 4px 5px rgba(35,18,6,.28));z-index:4}
+.prop-stamp{top:clamp(34px,5vw,56px);right:clamp(112px,18vw,186px);width:clamp(54px,8vw,78px);opacity:.42;transform:rotate(11deg);z-index:2}
+.prop-tape-bl{bottom:clamp(26px,4vw,42px);left:clamp(90px,14vw,155px);width:clamp(68px,10vw,102px);height:20px;background:rgba(188,148,96,.72);transform:rotate(-18deg);clip-path:polygon(3% 0,97% 4%,100% 25%,96% 52%,100% 78%,95% 100%,4% 96%,0 72%,4% 44%,0 18%);box-shadow:0 2px 4px rgba(0,0,0,.15);z-index:2}
+
+header{position:relative;z-index:3;text-align:center;padding:clamp(6px,1.5vw,16px) clamp(36px,9vw,84px) 6px}
+h1{font-weight:600;font-size:clamp(1.85rem,4.6vw,3.1rem);letter-spacing:.12em;margin:0;color:var(--wood2);text-shadow:0 1px 0 rgba(255,248,230,.65)}
+.tag{font-size:clamp(1.35rem,3.3vw,1.95rem);margin:6px 0 0;color:var(--red)}
+.hint{margin:4px 0 0;font-size:clamp(1.15rem,2.6vw,1.35rem);color:var(--wood1)}
+.header-rule{width:min(240px,55%);height:10px;margin:10px auto 0;opacity:.55;background:radial-gradient(circle,#7a4a26 2px,transparent 2.5px) center/18px 10px repeat-x}
+
+.scene{position:relative;z-index:3;perspective:1400px;display:flex;justify-content:center;padding:18px 8px 26px}
+.cup{position:relative;width:min(540px,82vw);aspect-ratio:5/6;background:linear-gradient(90deg,#3b2210,#5b3418 6%,#4b2a14 94%,#2f1a0b);padding:3.5%;border-radius:10px 10px 4px 4px;box-shadow:0 28px 36px -10px rgba(34,18,6,.58),0 8px 16px rgba(34,18,6,.28),inset 0 0 0 3px rgba(255,220,160,.12)}
+.cup:before{content:"";position:absolute;left:-3.5%;right:-3.5%;top:-3.8%;height:5.2%;background:linear-gradient(#a77041,#6a3f1e 70%,#4c2b12);border-radius:8px 8px 2px 2px;box-shadow:0 6px 10px rgba(0,0,0,.4)}
+.cup:after{content:"";position:absolute;left:3.5%;right:3.5%;bottom:-3.2%;height:3.2%;background:linear-gradient(#3f2310,#271509);border-radius:0 0 6px 6px;box-shadow:0 6px 10px rgba(0,0,0,.35)}
+.inside{position:relative;width:100%;height:100%;background:linear-gradient(#2a170a,#3d2412);display:grid;grid-template-columns:1fr 1fr;box-shadow:inset 0 0 40px #000}
+.inside .half{display:flex;flex-direction:column;justify-content:space-evenly;align-items:center;padding:10px;border-right:3px solid #1d1006}
+.inside .half:last-child{border:0}
+.shelf{width:90%;height:26%;border-bottom:6px solid #7a4a26;display:flex;align-items:flex-end;justify-content:center;gap:8px;font-size:clamp(1.4rem,5vw,2.4rem)}
+.door{position:absolute;top:3.5%;bottom:3.5%;width:46.5%;background:linear-gradient(100deg,#8a5429,#6b3d1c 40%,#7d4a24 60%,#5a3217),repeating-linear-gradient(90deg,rgba(0,0,0,.08) 0 3px,transparent 3px 9px);background-blend-mode:multiply;border:3px solid #3b2210;transition:transform 1.1s cubic-bezier(.5,0,.2,1);transform-style:preserve-3d;box-shadow:inset 0 0 0 10px rgba(0,0,0,.12),inset 0 0 0 12px rgba(255,220,160,.15)}
+.door.l{left:3.5%;transform-origin:left center;border-radius:6px 0 0 6px}
+.door.r{right:3.5%;transform-origin:right center;border-radius:0 6px 6px 0}
+.door.l.open{transform:rotateY(-112deg)}.door.r.open{transform:rotateY(112deg)}
+.door .panel{position:absolute;inset:9% 12%;border:3px solid rgba(0,0,0,.35);box-shadow:inset 0 0 18px rgba(0,0,0,.35),0 0 0 2px rgba(255,220,160,.12);display:grid;place-items:center;text-align:center;font-size:clamp(1.3rem,4vw,2rem);color:rgba(255,235,190,.78)}
+.door::before,.door::after{content:"";position:absolute;width:8px;height:22px;background:linear-gradient(90deg,#8c6a26,#e4c46d,#7a591a);border-radius:2px;box-shadow:0 1px 2px rgba(0,0,0,.5)}
+.door::before{top:14%}.door::after{bottom:14%}
+.door.l::before,.door.l::after{left:-4px}
+.door.r::before,.door.r::after{right:-4px}
+.handle{position:absolute;top:48%;width:clamp(38px,9vw,56px);aspect-ratio:1;border-radius:50%;border:0;cursor:pointer;background:radial-gradient(circle at 35% 30%,#fff1b8,#c9a24b 45%,#7a5a1c);box-shadow:0 6px 8px rgba(0,0,0,.55),inset 0 -3px 5px rgba(0,0,0,.35);transition:transform .25s}
+.handle:hover,.handle:focus-visible{transform:scale(1.14) rotate(12deg);outline:3px solid #fff3;outline-offset:4px}
+.l .handle{right:-4%}.r .handle{left:-4%}
+.label{position:absolute;top:calc(48% + clamp(44px,10vw,64px));font-size:clamp(1.2rem,3.4vw,1.7rem);background:var(--paper2);color:var(--ink);padding:2px 12px;border-radius:3px;transform:rotate(-4deg);box-shadow:0 3px 5px rgba(0,0,0,.4);pointer-events:none}
+.l .label{right:6%}.r .label{left:6%;transform:rotate(4deg)}
+.dust{position:fixed;width:4px;height:4px;border-radius:50%;background:rgba(255,235,190,.75);pointer-events:none;animation:fl linear infinite;z-index:4}
+@keyframes fl{from{transform:translate(0,105vh)}to{transform:translate(40px,-10vh)}}
+@media (max-width:600px){
+  .scrapbook-paper{padding:24px 12px 46px}
+  .scrapbook-sheet-bg{border-width:16px}
+  header{padding:12px 18px 4px}
+  .prop-stamp,.prop-tape-bl,.scrap-card{display:none}
+  .prop-rose{width:82px;top:-4px;right:2px}
+  .prop-book{width:96px;bottom:-4px;left:2px}
+  .prop-seal-cluster{width:92px;bottom:8px;right:8px}
+  .prop-clip{width:40px;left:12px;top:4px}
+  .prop-note{width:62px;height:48px;left:16px;top:16px}
+}
+/* sheet */
+.sheet{position:fixed;inset:0;z-index:10;background:var(--sheet);overflow-y:auto;padding:max(18px,env(safe-area-inset-top,0px)) 5vw 60px;transform:translateY(105%);transition:transform .8s cubic-bezier(.3,.7,.2,1);background-image:radial-gradient(rgba(120,80,30,.08) 1px,transparent 1px);background-size:16px 16px}
+.sheet.show{transform:none}
+.close{position:sticky;top:0;float:right;font:600 1.3rem 'Caveat',cursive;background:var(--red);color:#fff;border:0;border-radius:4px;padding:6px 16px;cursor:pointer;z-index:3}
+.sheet h2{font-size:clamp(1.8rem,4.5vw,2.8rem);margin:.6em 0 .1em;font-weight:600;color:#3b2a1d}
+.sheet .sub{font-size:1.5rem;margin:0 0 20px;color:var(--red)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .sheet h2{color:#efe0bd}:root:not([data-theme="light"]) .sheet .sub{color:#e2a08f}}
+.wall{display:flex;flex-wrap:wrap;gap:34px 28px;justify-content:center;padding:20px 0 40px}
+.pol{width:210px;background:#fffaf0;padding:12px 12px 14px;box-shadow:0 8px 14px rgba(0,0,0,.35);cursor:pointer;position:relative;border:0;text-align:left;font:inherit;color:var(--ink);transition:transform .3s,box-shadow .3s;transform:rotate(var(--r)) translateY(var(--y))}
+.pol:hover,.pol:focus-visible{transform:rotate(0) translateY(-10px) scale(1.05);box-shadow:0 16px 22px rgba(0,0,0,.4);z-index:2;outline:none}
+.pol:before{content:"";position:absolute;top:-12px;left:38%;width:70px;height:22px;background:var(--wash,rgba(125,138,98,.7));transform:rotate(-3deg)}
+.ph{height:170px;width:100%;display:flex;align-items:center;justify-content:center;font-size:3rem;background:var(--g);box-shadow:inset 0 0 22px rgba(0,0,0,.2);overflow:hidden}
+.ph.has-img{background:#24150b;padding:4px}
+.ph img{max-width:100%;max-height:100%;width:100%;height:100%;object-fit:contain;display:block;transition:opacity .25s ease}
+.pol b{display:block;font:600 1.45rem 'Caveat',cursive;margin-top:8px}.pol small{font:1.1rem 'Caveat',cursive;color:#7a5a3c}
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:22px;padding-bottom:30px}
+.pc{background:var(--paper2);border:0;text-align:left;padding:18px;cursor:pointer;font:inherit;color:var(--ink);box-shadow:0 5px 10px rgba(0,0,0,.3);transform:rotate(var(--r));transition:transform .3s;background-image:repeating-linear-gradient(transparent 0 25px,rgba(120,90,50,.18) 25px 26px)}
+.pc:hover,.pc:focus-visible{transform:rotate(0) translateY(-6px);outline:none}
+.pc b{font:600 1.7rem 'Caveat',cursive;display:block}.pc span{font:1.25rem/1.3 'Caveat',cursive;color:#6a4a2c}
+.diary{background:#6b3d1c;border-radius:10px;padding:18px;box-shadow:0 10px 20px rgba(0,0,0,.4);margin-top:14px}
+.diary>div{background:var(--sheet);padding:20px;border-radius:4px}
+.diary h3{font-size:2.2rem;margin:0}
+.diary p.sub{margin:0 0 16px}
+/* modal */
+.modal{position:fixed;inset:0;z-index:30;background:rgba(20,10,4,.7);display:none;place-items:center;padding:16px}
+.modal.show{display:grid}
+.sheetpage{background:var(--paper2);color:var(--ink);max-width:620px;width:100%;max-height:88vh;overflow:auto;padding:26px 28px;box-shadow:0 20px 50px #000;position:relative;animation:pop .35s ease;background-image:radial-gradient(circle at 20% 10%,rgba(160,110,50,.15),transparent 60%)}
+@keyframes pop{from{transform:scale(.9) rotate(-2deg);opacity:0}}
+.sheetpage .ph{height:190px;margin-bottom:14px}
+.sheetpage .ph.hero{height:240px;background:#24150b;border-radius:4px;padding:6px}
+.sheetpage .ph.hero img{max-width:100%;max-height:100%;width:100%;height:100%;object-fit:contain}
+.thumbs{display:flex;gap:8px;flex-wrap:wrap;margin:-4px 0 12px}
+.thumbs button{padding:2px;border:2px solid transparent;border-radius:4px;overflow:hidden;width:66px;height:48px;display:flex;align-items:center;justify-content:center;cursor:pointer;background:#24150b;opacity:.72;transition:opacity .2s,border-color .2s}
+.thumbs button.on,.thumbs button:hover{opacity:1;border-color:var(--red)}
+.thumbs img{max-width:100%;max-height:100%;width:100%;height:100%;object-fit:contain;display:block}
+.sheetpage h3{font:600 2.1rem 'Caveat',cursive;margin:0}
+.sheetpage .m{font:1.3rem 'Caveat',cursive;color:var(--red)}
+.sheetpage p{font:1.4rem/1.45 'Caveat',cursive;margin:.5em 0}
+.sheetpage p b{color:var(--red)}
+.sheetpage pre{font:1.55rem/1.5 'Caveat',cursive;white-space:pre-wrap;margin:10px 0}
+.nav{display:flex;justify-content:space-between;gap:10px;margin-top:14px}
+.nav button,.x{font:600 1.3rem 'Caveat',cursive;background:var(--wood1);color:#fff;border:0;border-radius:4px;padding:5px 16px;cursor:pointer}
+.x{position:absolute;top:10px;right:10px;background:var(--red)}
+button:focus-visible{outline:3px solid var(--brass);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*{transition-duration:.01s!important;animation:none!important}}
+</style></head>
+<body>
+<main class="scrapbook-stage">
+<div class="scrapbook-wrap">
+  <div class="collage-bg" aria-hidden="true">
+    <div class="scrap-card scrap-ledger"></div>
+    <div class="scrap-card scrap-stamp-sheet"></div>
+    <div class="scrap-card scrap-gingham"></div>
+    <div class="scrap-card scrap-postcard"></div>
+  </div>
+
+  <div class="scrapbook-paper">
+    <div class="scrapbook-sheet-bg" aria-hidden="true"></div>
+    <div class="paper-distress" aria-hidden="true"></div>
+    <div class="prop prop-note" aria-hidden="true"></div>
+    <div class="prop prop-tape-bl" aria-hidden="true"></div>
+
+    <!-- Top-left metallic paperclip -->
+    <svg class="prop prop-clip" viewBox="0 0 80 140" aria-hidden="true">
+      <path d="M28 112 V34 C28 16 54 16 54 34 V104 C54 118 36 118 36 104 V42 C36 34 46 34 46 42 V92" fill="none" stroke="#5d5952" stroke-width="6.5" stroke-linecap="round"/>
+      <path d="M27 112 V34 C27 15 53 15 53 34 V104 C53 117 35 117 35 104 V42 C35 33 45 33 45 42 V92" fill="none" stroke="#b9b5ad" stroke-width="2.5" stroke-linecap="round"/>
+    </svg>
+
+    <!-- Faint vintage postmark stamp -->
+    <svg class="prop prop-stamp" viewBox="0 0 120 120" aria-hidden="true">
+      <circle cx="60" cy="60" r="48" fill="none" stroke="#6d4728" stroke-width="2" stroke-dasharray="5 3"/>
+      <circle cx="60" cy="60" r="36" fill="none" stroke="#6d4728" stroke-width="1.2"/>
+      <path d="M20 55 H100 M20 65 H100" stroke="#6d4728" stroke-width="1"/>
+      <text x="60" y="42" text-anchor="middle" font-size="9" font-family="Georgia,serif" fill="#6d4728" letter-spacing="1.5">ARCHIVE</text>
+      <text x="60" y="84" text-anchor="middle" font-size="8.5" font-family="Georgia,serif" fill="#6d4728" letter-spacing="1.2">STORIES</text>
+    </svg>
+
+    <!-- Top-right dried pressed rose with torn kraft tape -->
+    <svg class="prop prop-rose" viewBox="0 0 180 220" aria-hidden="true">
+      <!-- Stem & dried leaves -->
+      <path d="M96 92 Q98 145 94 205" fill="none" stroke="#5d5c37" stroke-width="4.5" stroke-linecap="round"/>
+      <path d="M95 140 Q74 132 66 144 Q78 152 95 144" fill="#6e6b43" stroke="#4a482b" stroke-width="1"/>
+      <!-- Dried rose petals -->
+      <path d="M94 26 C64 20 42 46 54 74 C64 94 86 98 96 96 C110 98 134 86 138 62 C142 36 118 22 94 26 Z" fill="#8b423c" stroke="#5a2621" stroke-width="1.5"/>
+      <path d="M62 42 C56 64 72 86 94 88 C114 88 128 66 122 44 C108 32 78 30 62 42 Z" fill="#a15249" stroke="#672d28" stroke-width="1.2"/>
+      <path d="M74 44 C70 62 82 76 96 76 C108 76 114 60 108 46 C98 38 82 38 74 44 Z" fill="#77322d" stroke="#511f1b" stroke-width="1.1"/>
+      <path d="M84 52 C84 62 92 68 99 65 C104 62 103 52 96 48 C90 46 84 48 84 52 Z" fill="#5e2420"/>
+      <!-- Sepals -->
+      <path d="M94 96 Q84 78 72 82 Q82 94 94 96 M94 96 Q106 78 118 84 Q106 94 94 96 M94 96 Q94 74 96 70 Q98 84 94 96" fill="#6d6f45" stroke="#494a2b" stroke-width="1"/>
+      <!-- Torn kraft masking tape over stem -->
+      <path d="M36 112 L152 106 L156 115 L150 123 L155 133 L148 140 L38 145 L33 135 L39 126 L32 118 Z" fill="rgba(184,142,88,0.84)" stroke="rgba(128,92,48,0.35)" stroke-width="1"/>
+      <path d="M44 121 L142 117 M42 132 L145 128" stroke="rgba(135,96,48,0.22)" stroke-width="1"/>
+    </svg>
+
+    <!-- Bottom-left open vintage handwritten journal -->
+    <svg class="prop prop-book" viewBox="0 0 220 155" aria-hidden="true">
+      <!-- Dark cover backing -->
+      <path d="M14 26 L108 38 L204 20 L212 130 L108 148 L8 134 Z" fill="#4f2d15" stroke="#2c1709" stroke-width="2"/>
+      <!-- Stacked page edges -->
+      <path d="M18 29 L107 41 L199 24 L204 123 L107 140 L14 126 Z" fill="#cbb187"/>
+      <!-- Left page -->
+      <path d="M22 24 Q64 20 107 37 L107 136 Q64 119 18 122 Z" fill="#efe0bf" stroke="#b5986b" stroke-width="1.2"/>
+      <!-- Right page -->
+      <path d="M107 37 Q152 16 196 20 L201 118 Q154 116 107 136 Z" fill="#f4e8cd" stroke="#b5986b" stroke-width="1.2"/>
+      <!-- Spine crease -->
+      <path d="M107 37 L107 136" stroke="#8a6840" stroke-width="2"/>
+      <!-- Handwritten cursive lines on left & right pages -->
+      <g fill="none" stroke="#5f4126" stroke-opacity="0.65" stroke-width="1.3" stroke-linecap="round">
+        <path d="M32 42 q8-5 15 0 t16-1 14 1 16-2"/><path d="M31 54 q10-4 18 1 t14-2 16 1 12-1"/>
+        <path d="M30 66 q9-4 17 0 t15-1 15 2 14-2"/><path d="M29 78 q8-3 16 1 t17-2 15 1 12-1"/>
+        <path d="M28 90 q10-4 18 1 t16-2 14 1"/><path d="M28 102 q9-3 15 1 t14-2 16 1"/>
+        <path d="M119 42 q10-5 18-1 t16-2 16 0 14-2"/><path d="M120 54 q9-4 17 0 t15-2 16 0 15-1"/>
+        <path d="M120 66 q8-4 18 0 t14-2 17 0 13-1"/><path d="M121 78 q9-4 16 0 t16-2 15 0 14-1"/>
+        <path d="M121 90 q10-4 17 0 t15-2 14 1"/><path d="M122 102 q8-3 14 0 t15-2 12 0"/>
+      </g>
+    </svg>
+
+    <!-- Bottom-right pressed sprig, washi tape & wax seal -->
+    <svg class="prop prop-seal-cluster" viewBox="0 0 200 165" aria-hidden="true">
+      <!-- Pressed lavender/fern sprig -->
+      <path d="M148 20 Q132 68 118 124" fill="none" stroke="#66714d" stroke-width="2.5" stroke-linecap="round"/>
+      <g fill="#7d8a62" stroke="#535e3e" stroke-width="0.8">
+        <ellipse cx="144" cy="34" rx="7" ry="3" transform="rotate(-32 144 34)"/>
+        <ellipse cx="151" cy="44" rx="7" ry="3" transform="rotate(24 151 44)"/>
+        <ellipse cx="136" cy="52" rx="8" ry="3.2" transform="rotate(-36 136 52)"/>
+        <ellipse cx="145" cy="64" rx="8" ry="3.2" transform="rotate(22 145 64)"/>
+        <ellipse cx="129" cy="72" rx="8.5" ry="3.4" transform="rotate(-38 129 72)"/>
+        <ellipse cx="138" cy="84" rx="8.5" ry="3.4" transform="rotate(20 138 84)"/>
+      </g>
+      <!-- Sage washi tape -->
+      <path d="M98 62 L176 88 L172 105 L95 79 Z" fill="rgba(125,138,98,0.72)" stroke="rgba(85,96,62,0.3)" stroke-width="1"/>
+      <!-- Wax seal -->
+      <path d="M72 90 C88 86 102 98 100 116 C103 130 90 144 74 142 C58 145 45 133 47 118 C43 102 56 88 72 90 Z" fill="#8f3227" stroke="#5d1d15" stroke-width="1.6"/>
+      <circle cx="73" cy="116" r="19" fill="#9c3b2e" stroke="#6e2319" stroke-width="1.5"/>
+      <circle cx="73" cy="116" r="15" fill="none" stroke="rgba(255,222,168,0.42)" stroke-width="1"/>
+      <text x="73" y="123" text-anchor="middle" font-family="Georgia,serif" font-style="italic" font-size="19" fill="#ecd29a">S</text>
+    </svg>
+
+    <header>
+      <h1>SEERTHI ADHAVAN</h1>
+      <p class="tag hand">Two sides of me, a thousand little stories.</p>
+      <p class="hint hand">Choose a handle to explore my world.</p>
+      <div class="header-rule" aria-hidden="true"></div>
+    </header>
+
+    <div class="scene"><div class="cup">
+      <div class="inside">
+        <div class="half"><div class="shelf">📔🌸</div><div class="shelf">📷✉️</div><div class="shelf">🖋️🕯️</div></div>
+        <div class="half"><div class="shelf">🏆📜</div><div class="shelf">📚🧭</div><div class="shelf">🎖️🗂️</div></div>
+      </div>
+      <div class="door l" id="dl"><div class="panel hand">Personal</div><button class="handle" id="hl" aria-label="Open the Personal door"></button><div class="label hand">Personal</div></div>
+      <div class="door r" id="dr"><div class="panel hand">Professional</div><button class="handle" id="hr" aria-label="Open the Professional door"></button><div class="label hand">Professional</div></div>
+    </div></div>
+  </div>
+</div>
+</main>
+
+<section class="sheet" id="sp" aria-label="Personal"><button class="close" data-close>Close the door</button>
+<h2>The Person Behind the Portfolio</h2><p class="sub hand">A diary, a few photographs and some pressed flowers.</p>
+<h2 style="font-size:1.8rem">My Chapters</h2><p class="sub hand" style="font-size:1.3rem">Moments, keepsakes and little pieces of who I am.</p>
+<div class="wall" id="months"></div>
+<div class="diary"><div><h3 class="hand">Between the Lines</h3><p class="sub hand">Some thoughts are too beautiful to remain unspoken.</p><div class="cards" id="poems"></div></div></div>
+</section>
+
+<section class="sheet" id="sr" aria-label="Professional"><button class="close" data-close>Close the door</button>
+<h2>My Journey of Becoming</h2><p class="sub hand">An archive of events, volunteering and the things they taught me.</p>
+<div class="wall" id="events"></div>
+</section>
+
+<div class="modal" id="modal"><div class="sheetpage" id="mp" role="dialog" aria-modal="true"></div></div>
+
+<script>
+const G=['linear-gradient(135deg,#e8b9a0,#b36a56)','linear-gradient(135deg,#b8c9a0,#6d8a5c)','linear-gradient(135deg,#a9c2d4,#5f86a3)','linear-gradient(135deg,#e6d08e,#b88a3a)','linear-gradient(135deg,#cdb3d6,#8a6a9c)','linear-gradient(135deg,#f0c2c8,#c0707d)'];
+const months=[
+{t:"Mini Me",d:"Early Memories",e:"🩹",g:G[0],imgs:["assets/personal/minime-1.jpg"],story:"A little throwback to early stage days, holding a handmade \"First Aid\" sign long before engineering ever entered the picture."},
+{t:"School Days",d:"Growing Up",e:"🎒",g:G[1],imgs:["assets/personal/school-1.jpg","assets/personal/school-2.jpg","assets/personal/school-3.jpg","assets/personal/school-4.jpg"],story:"School was where little pieces of who I am today first came together. Somewhere between classrooms, competitions, responsibilities, and endless activities, I became a little more responsible, creative, and studious — or maybe a nerd, as Gen Z would say! 😂\n\nIt gave me more than just lessons and grades. It gave me opportunities to explore, memories to look back on, friendships to hold close, and some of the best people to grow up with.\n\nLooking back, it wasn't just a place where I studied; it was a place where I discovered little versions of myself that I never knew existed. ❤️"},
+{t:"A Fresh Page",d:"College Chapter",e:"📓",g:G[2],imgs:["assets/personal/fresh-1.jpg","assets/personal/fresh-2.jpg"],story:"College has been a strange yet beautiful mix of figuring things out, stepping out of my comfort zone, meeting new people, exploring opportunities, and occasionally questioning all my life decisions! It's where I'm slowly discovering what I enjoy, what I'm capable of, and who I want to become. A little chaos, a lot of learning, unexpected friendships, and countless stories still being written.\n\nMy favourite phrase for this college chapter: A beautiful mess of learning, unlearning, exploring, and becoming. ❤️"},
+{t:"Moving Forward",d:"Biology-Maths to Engineering",e:"🌿",g:G[3],imgs:["assets/personal/moving-1.jpg","assets/personal/moving-2.jpg","assets/personal/moving-3.jpg","assets/personal/moving-4.jpg","assets/personal/moving-5.jpg"],story:"Coming from a Biology-Maths background and stepping into the world of engineering was never something I thought would be easy. It meant starting almost from scratch, entering unfamiliar spaces, and finding my place in a field I was still trying to understand.\n\nCollege has pushed me to do things I wasn't always comfortable with — speaking to new people, learning unfamiliar technologies, participating in events, exploring opportunities, and simply showing up even when I doubted myself.\n\nThere have been moments of confusion, hesitation, and self-doubt, but also little discoveries that make the journey worthwhile.\n\nI'm still figuring things out, still learning, and still finding my interests. Maybe moving forward isn't about having everything planned; it's about being brave enough to explore something completely new.\n\nFrom a familiar world to an unfamiliar one, one step, one opportunity, and one experience at a time. ❤️"},
+{t:"A Quiet Milestone",d:"Finding My Voice",e:"🌼",g:G[4],imgs:["assets/personal/milestone-1.jpg"],story:"A quiet but meaningful milestone in my journey. I started volunteering, found myself standing on stages, attending seminars, and slowly becoming comfortable in spaces I once hesitated to enter. Somewhere along the way, I also discovered a little creative side of myself — writing short pieces that I like to call poems (well, at least according to me! :)).\n\nNothing extraordinary perhaps, but these little changes mean a lot to me. I'm learning to express myself, take up space, try new things, and discover versions of myself I hadn't met before.\n\nSometimes, growth is not loud. Sometimes, it's just noticing how much you've changed."},
+{t:"Looking Back",d:"Full Circle",e:"📷",g:G[5],imgs:["assets/personal/looking-1.jpg","assets/personal/looking-2.jpg"],story:"Looking back, it's quite a journey from being someone who was once completely immersed in the dream of becoming a doctor to now finding my way through engineering. A field I barely knew anything about, a world I never imagined myself stepping into. The transition wasn't easy. There were moments of confusion, self-doubt, and times when I wondered if I truly belonged here. Coming from a completely different background meant starting fresh, learning things from scratch, and discovering my interests all over again.\n\nBut slowly, I began opening myself up to new possibilities. From exploring technology and participating in events to volunteering, meeting new people, and taking up opportunities I would have once hesitated to try. I still have a lot to learn, and I definitely don't have everything figured out, but I'm trying to make the best of every opportunity that comes my way.\n\nMaybe this wasn't the path I once dreamed of, but I'm slowly learning to love the possibilities it brings. ❤️"}
+];
+const poems=[
+{t:"Late Nights",s:"On overthinking & feeling deeply",b:"I hate late nights.\nMaybe it\u2019s the overthinking.\n\nThe whole world sleeps peacefully,\nand here I am worrying about something I don\u2019t even know.\n\nIt\u2019s unbelievable how happiness lasts a second\nand sadness stretches on forever.\n\nThe most genuine, happy part of me is still alive,\nbut I\u2019ve lost faith in connection.\nI don\u2019t want to trust anyone.\nI don\u2019t want to share happy moments,\nbecause they just turn bittersweet.\n\nPeople change.\nI just never thought it would be this soon.\n\nSometimes I wish I didn\u2019t feel things so deeply."},
+{t:"A Simple Gesture",s:"On small acts that linger",b:"Sometimes your simple gesture helps a person to patch something you have not broken. For you they might just me an another person but for them you were a person they wanted to cherish forever. Just a small act which made a huge impact."},
+{t:"Growing to Give",s:"On kindness, care & healing",b:"I used to care about others ,\ntake care of them like it's my duty,\nmy responsibility\nYears pass by\nNow it doesn't feel like responsibility\nIt gives happiness, an untold satisfaction\nWe grow .. and have grown to a point where we start admiring people not for their beauty or appealing but for their kindness .. we fall for their care , love.\nSeeing those lovely smiles it heals our un known broken pieces. like it is some kind of medicine with soo much power called love. We grow a little too much where our longing eyes for toys for happiness is not anymore a true happiness.we grow to give and spread soo much happiness and love."},
+{t:"Someday, I Will",s:"A heavy feeling & quiet hope",b:"There\u2019s a heavy feeling inside me,\nlike a stone lodged in my throat,\nan urge to cry that lingers for hours.\n\nI\u2019m not sad\u2014\nor maybe I\u2019m trying not to be.\n\nI find myself wanting people around me,\nperhaps to feel happy,\nto feel loved,\nto feel cared for.\n\nSo many thoughts run through my mind,\nquestions with no answers yet.\n\nBut I know this much:\nI may not find them today,\nbut someday,\nI will."},
+{t:"Dear Best Friend",s:"Unspoken honesty",b:"Dear best friend\nI know that I am not your only friend\nBut deep down i believed that I would be the perfect one just only one\nBut it's my bad to think\nIt hurts when u become close to other ,\nwhen u share your details to other .\ndeep down i know that I don't have any rights\nbut it's my bad to think that u would also be mine\nIt hurts to see u with other\nBut it also makes me happy to look what kind person you have become.\nDeep down i know that you will always be my first But it's my bad to think that i would be yours too."}
+];
+const events=[
+{n:"Happy Reading Community",r:"Volunteer",d:"2025",e:"📖",g:G[1],desc:"I volunteered for 30 days while studying in 12th grade. I taught basic English grammar to young learners.",c:"Taught foundational English grammar and reading confidence over 30 days.",l:"Patience, clear communication, and the joy of helping students learn."},
+{n:"Beginning of CodeSapiens",r:"First Campus Outing & Speaker",d:"2026",e:"🎙️",g:G[0],imgs:["assets/journey/codesapiens-1.jpg","assets/journey/codesapiens-2.jpg"],desc:"CodeSapiens' Sapiens Campus is something I never imagined I would be a part of. What started as my first outing beyond the college campus turned into a collection of unforgettable firsts.\n\nMy first debate, my first time holding a mic, and my first experience speaking in front of dozens of people. A journey filled with new experiences, little moments of courage, and memories I'll always cherish.\n\nSometimes, the most unexpected experiences turn out to be the most memorable ones.",c:"Stepped onto the mic for my first debate and spoke in front of dozens of peers.",l:"Courage outside my comfort zone and how unexpected steps become lasting memories."},
+{n:"Sairam SDG Ideathon 6.0",r:"3rd Prize Winner – Team D09",d:"May 2026",e:"🏆",g:G[3],imgs:["assets/journey/ideathon-3.jpg","assets/journey/ideathon-2.jpg","assets/journey/ideathon-1.jpg"],desc:"Ideathon 2026 — A beautiful day and a memory I'll carry with me forever!\n\nMy first-ever win, and what a journey it has been! Alongside teammates Kaviya and Sathana (Project ID: SEC25COID352, Embedded Systems), we secured 3rd place under SDG 4 – Quality Education for our project \"Intelligent Priority-Based Directional Sound-to-Haptic Smartwatch for Deaf and Hard-of-Hearing Individuals\".\n\nBehind this achievement were countless struggles, unexpected turns, and moments when we almost lost hope. Our project was actually aligned with SDG 3, but due to a registration mistake, we ended up registering under SDG 4. Just when we thought everything was over and we were done for good, life had a surprise waiting for us! What seemed like a mistake at first turned into one of the most beautiful surprises of the day.\n\nThis win is more than just a prize. It's a reminder that sometimes, even when things don't go as planned, something wonderful can still happen. Grateful for the experience, the team, the lessons, and above all, my very first win. Here's to many more firsts!",c:"Co-created and pitched an embedded directional sound-to-haptic smartwatch prototype with Kaviya and Sathana.",l:"Resilience through setbacks, teamwork under pressure, and trusting the journey even when plans shift."},
+{n:"IEEE EU-REKA 2026 – Pune",r:"Grand Finalist – Team FineWorks",d:"2026",e:"🏅",g:G[2],imgs:["assets/journey/eureka-1.jpg","assets/journey/eureka-2.jpg","assets/journey/eureka-3.jpg"],desc:"Beyond Competitions and Classrooms: A Journey of Learning.\n\nFrom visiting schools and interacting with curious young minds to representing our ideas at the IEEE EU-REKA 2026 Grand Finale at MCCIA in Pune, these experiences have been truly memorable. With Team FineWorks (Praveen Balaji G, Saranesh S, Seerthi Adhavan, and Sakthi Saran G, mentored by Mr. M. S. Ulaganathan), we presented \"FineConnect – A Unified Opportunity & Innovation Ecosystem for Rural Schools\".\n\nThe school visits taught me the joy of sharing knowledge and inspiring others, while the competition gave me opportunities to learn, adapt, collaborate, and step outside my comfort zone. Although we didn't secure a win, being shortlisted among 630 teams, reaching the final round, and receiving the IEEE EU-REKA Medal of Honour 2026 was an achievement in itself.\n\nMore than awards or recognition, these experiences gave me valuable lessons, wonderful memories, and a fresh perspective on innovation and teamwork. Every experience is a step forward, and this is just the beginning!",c:"Visited rural schools, co-built FineConnect, and pitched at the IEEE EU-REKA 2026 Grand Finale in Pune.",l:"Adapting across stages, collaborating at national scale, and valuing growth beyond trophies."},
+{n:"Sapiens Campus 2026",r:"Volunteer & Event Organiser",d:"2026",e:"🤝",g:G[4],imgs:["assets/journey/sapiens-1.jpg","assets/journey/sapiens-2.jpg","assets/journey/sapiens-3.jpg","assets/journey/sapiens-4.jpg","assets/journey/sapiens-5.jpg"],desc:"Sapiens Campus has given me so much more than I ever expected. It gave me exposure, introduced me to new people and communities, and helped me find a circle of friends with whom I could grow, learn, share ideas, and have meaningful discussions.\n\nFrom becoming a volunteer to getting opportunities to organise and conduct events, share knowledge, and take up new responsibilities, every experience has helped me step out of my comfort zone and discover something new about myself.\n\nIt's been a journey of learning, connecting, exploring, and growing. More than just being part of a community, it's about finding a space where I get to contribute, create, and grow alongside others.\n\nAnd honestly, I'm grateful for every opportunity, every connection, and every little experience that made this journey special.",c:"Volunteered, organised and conducted community events, and shared ideas across student tech gatherings.",l:"Community building, taking ownership of events, and growing alongside peers."}
+];
+const $=s=>document.querySelector(s),rnd=(a,b)=>Math.random()*(b-a)+a;
+function pol(i,list,name,sub,e,g,img){const b=document.createElement('button');b.className='pol';b.style.cssText=`--r:${rnd(-6,6).toFixed(1)}deg;--y:${Math.round(rnd(-14,14))}px;--wash:${['rgba(125,138,98,.7)','rgba(201,162,75,.7)','rgba(156,59,46,.55)'][i%3]}`;
+b.innerHTML=`<div class="ph${img?' has-img':''}" style="--g:${g}">${img?`<img src="${img}" alt="${name}" loading="lazy">`:e}</div><b>${name}</b><small>${sub}</small>`;b.onclick=()=>openM(list,i);return b}
+function swapImg(img,src){if(!img)return;img.style.opacity='.25';setTimeout(()=>{img.src=src;img.style.opacity='1'},160)}
+function fillWall(sel,list,getMeta){const el=$(sel);list.forEach((m,i)=>{const [name,sub]=getMeta(m),card=pol(i,list,name,sub,m.e,m.g,m.imgs&&m.imgs[0]);el.append(card);
+if(m.imgs&&m.imgs.length>1){let k=0;const im=card.querySelector('img');setInterval(()=>{k=(k+1)%m.imgs.length;swapImg(im,m.imgs[k])},2000)}})}
+fillWall('#months',months,m=>[m.t,m.d]);
+fillWall('#events',events,m=>[m.n,m.r+', '+m.d]);
+poems.forEach((p,i)=>{const b=document.createElement('button');b.className='pc';b.style.setProperty('--r',rnd(-2.5,2.5).toFixed(1)+'deg');b.innerHTML=`<b>${p.t}</b><span>${p.s}</span>`;b.onclick=()=>openM(poems,i);$('#poems').append(b)});
+let cur=[],ix=0,last,slideTimer=null;
+function openM(l,i){cur=l;ix=i;last=document.activeElement;draw();$('#modal').classList.add('show')}
+function mediaHtml(x,title){const imgs=x.imgs||[];return imgs.length?`<div class="ph hero"><img id="heroImg" src="${imgs[0]}" alt="${title}"></div>${imgs.length>1?`<div class="thumbs">${imgs.map((u,k)=>`<button type="button" class="${k===0?'on':''}" data-idx="${k}" aria-label="View photo ${k+1}"><img src="${u}" alt="${title} photo ${k+1}"></button>`).join('')}</div>`:''}`:`<div class="ph" style="--g:${x.g}">${x.e}</div>`}
+function draw(){clearInterval(slideTimer);slideTimer=null;const x=cur[ix];let h='';
+if(x.story){const paras=x.story.split('\n\n').map(p=>`<p>${p}</p>`).join('');h=`${mediaHtml(x,x.t)}<h3>${x.t}</h3><div class="m">${x.d}</div>${paras}`}
+else if(x.b)h=`<h3>${x.t}</h3><div class="m">${x.s}</div><pre>${x.b}</pre>`;
+else{const paras=x.desc.split('\n\n').map(p=>`<p>${p}</p>`).join('');h=`${mediaHtml(x,x.n)}<h3>${x.n}</h3><div class="m">${x.r}, ${x.d}</div>${paras}<p><b>What I contributed:</b> ${x.c}</p><p><b>What I learned:</b> ${x.l}</p>`;}
+$('#mp').innerHTML=`<button class="x" aria-label="Close">✕</button>${h}<div class="nav"><button id="pv">‹ Previous</button><button id="nx">Next ›</button></div>`;
+const imgs=x.imgs||[];
+if(imgs.length>1){let sk=0;const hero=$('#heroImg'),btns=[...$('#mp .thumbs').querySelectorAll('button')];
+const go=k=>{sk=(k+imgs.length)%imgs.length;swapImg(hero,imgs[sk]);btns.forEach((b,j)=>b.classList.toggle('on',j===sk))};
+const start=()=>slideTimer=setInterval(()=>go(sk+1),2000);
+start();
+$('#mp .thumbs').onclick=e=>{const btn=e.target.closest('button[data-idx]');if(!btn)return;clearInterval(slideTimer);go(+btn.dataset.idx);start()}}
+$('#mp .x').onclick=closeM;$('#pv').onclick=()=>{ix=(ix+cur.length-1)%cur.length;draw()};$('#nx').onclick=()=>{ix=(ix+1)%cur.length;draw()};$('#nx').focus()}
+function closeM(){clearInterval(slideTimer);slideTimer=null;$('#modal').classList.remove('show');last&&last.focus()}
+$('#modal').onclick=e=>{if(e.target.id==='modal')closeM()};
+let openSide=null;
+function openDoor(side){const door=$(side==='l'?'#dl':'#dr');door.classList.add('open');openSide=side;
+setTimeout(()=>$(side==='l'?'#sp':'#sr').classList.add('show'),950)}
+function closeAll(){document.querySelectorAll('.sheet').forEach(s=>s.classList.remove('show'));
+setTimeout(()=>{document.querySelectorAll('.door').forEach(d=>d.classList.remove('open'));openSide=null},500)}
+$('#hl').onclick=()=>openDoor('l');$('#hr').onclick=()=>openDoor('r');
+document.querySelectorAll('[data-close]').forEach(b=>b.onclick=closeAll);
+document.addEventListener('keydown',e=>{if(e.key==='Escape')$('#modal').classList.contains('show')?closeM():openSide&&closeAll();
+if($('#modal').classList.contains('show')){if(e.key==='ArrowRight')$('#nx').click();if(e.key==='ArrowLeft')$('#pv').click()}});
+for(let i=0;i<26;i++){const d=document.createElement('i');d.className='dust';d.style.cssText=`left:${rnd(0,100)}vw;animation-duration:${rnd(14,32)}s;animation-delay:-${rnd(0,30)}s;opacity:${rnd(.2,.7)}`;document.body.append(d)}
+</script>
+</body></html>
